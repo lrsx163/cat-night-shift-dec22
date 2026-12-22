@@ -1,5 +1,6 @@
 """Mochi on the night shift.
 
+Gate: /output/entry.png must be 1024x1024 and at most 1 MiB.
 Copies the committed 1024x1024 entry.png to /output/entry.png using only
 the Python standard library, so the grader needs no image libraries.
 """
